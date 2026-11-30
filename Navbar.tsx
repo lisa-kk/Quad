@@ -33,6 +33,9 @@ export default function Navbar() {
         {email ? (
           <>
             <span className="nav-user">{email}</span>
+            <Link href="/auth" className="btn btn-primary">
+              Sign up
+            </Link>
             <button className="btn btn-ghost" onClick={signOut} type="button">
               Sign out
             </button>

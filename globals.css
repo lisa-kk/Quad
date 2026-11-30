@@ -56,6 +56,12 @@ a:hover { text-decoration: underline; }
 }
 .btn:hover { background: var(--green-dark); }
 .btn-ghost { background: transparent; color: var(--green); border: 1px solid var(--green); }
+/* Buttons inside the dark-green header: the old ghost style was dark green
+   text on a dark green background, so Sign out was effectively invisible. */
+.nav .btn-primary { background: #fff; color: var(--green); }
+.nav .btn-primary:hover { background: var(--sage); }
+.nav .btn-ghost { background: transparent; color: #fff; border: 1px solid #fff; }
+.nav .btn-ghost:hover { background: rgba(255, 255, 255, 0.15); }
 .btn-danger { background: var(--red); }
 .btn:disabled { opacity: 0.6; cursor: wait; }
 
